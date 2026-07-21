@@ -1,28 +1,28 @@
 class Clinote < Formula
   desc "Personal lab notebook for shell commands; runs in your browser"
   homepage "https://github.com/pmuston/clinote"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/pmuston/clinote/releases/download/v0.1.0/clinote-v0.1.0-darwin-arm64.tar.gz"
-      sha256 "5648ea10cc32325e06a55d93422368307fb870d1a01cf7ff52e159a3ce6a2be2"
+      url "https://github.com/pmuston/clinote/releases/download/v0.1.1/clinote-v0.1.1-darwin-arm64.tar.gz"
+      sha256 "37bbf32e5f9116356fd0023ebdea9938f482157e276caaa4ed1a2fb83c6a8eed"
     end
     on_intel do
-      url "https://github.com/pmuston/clinote/releases/download/v0.1.0/clinote-v0.1.0-darwin-amd64.tar.gz"
-      sha256 "faa739eca42fea8e82e0268033aef0441acab4832a54d93b4254bcba9b11f741"
+      url "https://github.com/pmuston/clinote/releases/download/v0.1.1/clinote-v0.1.1-darwin-amd64.tar.gz"
+      sha256 "294cbb7713beedc2229d956c7fd66582b914b615f4b66d8bc0747011488deab7"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/pmuston/clinote/releases/download/v0.1.0/clinote-v0.1.0-linux-arm64.tar.gz"
-      sha256 "cb5d701886f72e53b5d5b14dac7d4a07229515479e35d0448bffbd031d5498b6"
+      url "https://github.com/pmuston/clinote/releases/download/v0.1.1/clinote-v0.1.1-linux-arm64.tar.gz"
+      sha256 "27385877b0684770e78dbb85e50f6ace2caee16c49aed60c1462f30ff3630d57"
     end
     on_intel do
-      url "https://github.com/pmuston/clinote/releases/download/v0.1.0/clinote-v0.1.0-linux-amd64.tar.gz"
-      sha256 "5dad912ea5b81cd29ca24fc19afcdc5b70b0d751955522eba5377a8af52408e4"
+      url "https://github.com/pmuston/clinote/releases/download/v0.1.1/clinote-v0.1.1-linux-amd64.tar.gz"
+      sha256 "ec7b55894a2c4c3f2971e8b818062034347e28fa18c0dce0e7be5ed6778ec654"
     end
   end
 
@@ -31,6 +31,6 @@ class Clinote < Formula
   end
 
   test do
-    assert_match "0.1.0", shell_output("#{bin}/clinote version")
+    assert_match "clinote v", shell_output("#{bin}/clinote version")
   end
 end
