@@ -1,28 +1,28 @@
 class Clinote < Formula
   desc "Personal lab notebook for shell commands; runs in your browser"
   homepage "https://github.com/pmuston/clinote"
-  version "0.1.2"
+  version "0.1.3"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/pmuston/clinote/releases/download/v0.1.2/clinote-v0.1.2-darwin-arm64.tar.gz"
-      sha256 "f8a15dcd9e34228ed942ac9e8841429b9ccb5ceb5d68a68741bceaf577183d91"
+      url "https://github.com/pmuston/clinote/releases/download/v0.1.3/clinote-v0.1.3-darwin-arm64.tar.gz"
+      sha256 "59c581f58f7fa23fd1b7a3c6e0a8aa7b7624af28ffaffaf5a9b7fc811ccdaee1"
     end
     on_intel do
-      url "https://github.com/pmuston/clinote/releases/download/v0.1.2/clinote-v0.1.2-darwin-amd64.tar.gz"
-      sha256 "e25138808df9a241450705cd1a350deeacdf321cde8ea7b1888693273262db87"
+      url "https://github.com/pmuston/clinote/releases/download/v0.1.3/clinote-v0.1.3-darwin-amd64.tar.gz"
+      sha256 "f7f36c40e5966c005313965032311b735791de68365445bd866b66a75589160a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/pmuston/clinote/releases/download/v0.1.2/clinote-v0.1.2-linux-arm64.tar.gz"
-      sha256 "db1068276a98c8e2adf98b970c5b98b12b0242d9e89c483732a3b28b2c6e8ec9"
+      url "https://github.com/pmuston/clinote/releases/download/v0.1.3/clinote-v0.1.3-linux-arm64.tar.gz"
+      sha256 "a553c0ccda9b1057a156a3af101b8bd868dd44032ebbbc12d8822798931ab75b"
     end
     on_intel do
-      url "https://github.com/pmuston/clinote/releases/download/v0.1.2/clinote-v0.1.2-linux-amd64.tar.gz"
-      sha256 "19a2ef219764d1399a938cebdadf5ce40791c059af66cf2644d0e9c6fbaf099d"
+      url "https://github.com/pmuston/clinote/releases/download/v0.1.3/clinote-v0.1.3-linux-amd64.tar.gz"
+      sha256 "864f513941b57ea6b74eed2868fd5117e257f55bd775ff04aea0c1317af9fdfb"
     end
   end
 
